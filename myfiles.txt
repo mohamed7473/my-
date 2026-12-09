@@ -1,0 +1,4 @@
+hiiiii
+helllo
+this is new developer
+this is the first commit of the project
